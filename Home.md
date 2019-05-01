@@ -1,2 +1,4 @@
-Welcome to the community-calendar wiki!
-Here you can find details to our workflow and some git cheatsheets
+**Welcome to the community-calendar wiki!** <br>
+Here you can find details to our workflow and some git cheatsheets. Browse through the pages or use one of the direct links
+**git cheatsheet**
+**workflow**
