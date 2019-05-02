@@ -27,6 +27,11 @@ git checkout -b branch-creator/branch name
 ```
 One example: `myri/fix-css-styles`<br><br>
 
+**List all branches**<br>
+```
+git branch
+```
+
 **Stash changes**<br>
 Before switching branches the working directory in git needs to be clean. If you have uncommitted changes but want to switch branches use 
 ```
