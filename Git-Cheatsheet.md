@@ -8,13 +8,13 @@ git pull origin master
 ```
 git add file names
 git commit -m “commit message” 
-git push origin branch name
+git push origin branch_name
 ``` 
-"branch name" is only a placeholder for the actual branch name.<br>
+"branch_name" is only a placeholder for the actual branch name.<br>
 
 **Switch to a different branch**<br>
 ```
-git checkout branch name
+git checkout branch_name
 ```
 In case git can't switch to the branch although you're sure you typed in the correct name, do `git pull` and then try `git checkout branch name` again.<br><br>
 **Check the status of your working directory**<br>
@@ -23,9 +23,14 @@ git status
 ```
 **Create a new branch**<br>
 ```
-git checkout -b branch-creator/branch name
+git checkout -b branch-creator/branch_name
 ```
 One example: `myri/fix-css-styles`<br><br>
+**Push branch for the first time**<br>
+You do this to establish a connection between your local branch and the repository in GitHub. As long as you don't set the upstream, GitHub doesn't know about your new branch and your team members won't be able to pull it either. This needs to be done only once per branch.<br>
+```
+git push --set-upstream origin branch-creator/branch_name
+```
 
 **List all branches**<br>
 ```
